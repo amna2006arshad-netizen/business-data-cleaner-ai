@@ -1,0 +1,6 @@
+order_id,category,region,revenue,quantity
+1001,SaaS,Karachi,1200,2
+1002,Consulting,Lahore,,1
+1003,SaaS,Islamabad,950,1
+1004,Analytics,Karachi,2400,3
+1005,Analytics,Karachi,2400,3
